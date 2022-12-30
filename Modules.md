@@ -1,4 +1,0 @@
-- [**Sign Module**](https://github.com/PocketCloudSystm/PocketCloud/wiki/Sign-Module) (Enabled by default)
-- [**NPC Module**](https://github.com/PocketCloudSystm/PocketCloud/wiki/NPC-Module) (Enabled by default)
-- **HubCommand Module** (Enabled by default)
-- **GlobalChat Module** (Disabled by default)
