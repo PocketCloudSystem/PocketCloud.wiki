@@ -28,6 +28,9 @@ function createRequest(string $route, string $requestMethod, array $queries = []
     $body = substr($result, $len);
 
     if (($decoded = json_decode($body, true)) === null && $decoded === false) return [$code, $requestMethod, $header, $body];
+    //"$code" is the returned http status code
+    //"$requestMethod" is the provided request method
+    //"$decoded" is the decoded json response and "$body" is the raw json response
     return [$code, $requestMethod, $decoded];
 }
 ```
