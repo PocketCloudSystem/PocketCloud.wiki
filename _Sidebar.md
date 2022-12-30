@@ -11,3 +11,7 @@
 - [NPC Module](https://github.com/PocketCloudSystem/PocketCloud/wiki/NPC-Module)
 - [HubCommand Module](https://github.com/PocketCloudSystem/PocketCloud/wiki/HubCommand-Module)
 - [GlobalChat Module](https://github.com/PocketCloudSystem/PocketCloud/wiki/GlobalChat-Module)
+
+## [Commands](https://github.com/PocketCloudSystem/PocketCloud/wiki/Commands)
+
+## [Permissions](https://github.com/PocketCloudSystem/PocketCloud/wiki/Permissions)
