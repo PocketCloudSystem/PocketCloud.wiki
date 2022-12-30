@@ -5,7 +5,7 @@
   "rest-api": {
     "enabled": true,
     "port": 8000,
-    "auth-key": "0OWRAYVTX5"
+    "auth-key": "123"
   }
 }
 ```
