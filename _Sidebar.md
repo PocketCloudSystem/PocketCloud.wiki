@@ -7,7 +7,7 @@
 ## [Features](https://github.com/PocketCloudSystem/PocketCloud/wiki/Features)
 
 ## Modules
-- [Sign Module](https://github.com/PocketCloudSystm/PocketCloud/wiki/Sign-Module)
-- [NPC Module](https://github.com/PocketCloudSystm/PocketCloud/wiki/NPC-Module)
+- [Sign Module](https://github.com/PocketCloudSystem/PocketCloud/wiki/Sign-Module)
+- [NPC Module](https://github.com/PocketCloudSystem/PocketCloud/wiki/NPC-Module)
 - [HubCommand Module](https://github.com/PocketCloudSystem/PocketCloud/wiki/HubCommand-Module)
 - [GlobalChat Module](https://github.com/PocketCloudSystem/PocketCloud/wiki/GlobalChat-Module)
