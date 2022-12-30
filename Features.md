@@ -1,0 +1,11 @@
+- Templates
+- Dynamic Servers
+- Static Servers
+- RestAPI
+- Customizable Messages (Location: storage/inGame/messages.json)
+- Maintenance System
+- Automatically downloading server software (PocketMine, WaterdogPE) & plugins (CloudBridge)
+- Cloud Plugins (Location: storage/plugins/cloud)
+- Modules (can be activated/deactivated in the modules.json located in storage/inGame)
+- Custom sign layouts (also located in storage/inGame)
+- Notify (In-game notifications)
