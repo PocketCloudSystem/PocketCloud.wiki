@@ -1,0 +1,3 @@
+- Linux OS
+- Java 17
+- Screen or tmux
