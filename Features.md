@@ -9,3 +9,7 @@
 - Modules (can be activated/deactivated in the modules.json located in storage/inGame)
 - Custom sign layouts (also located in storage/inGame)
 - Notify (In-game notifications)
+
+## NOTE
+- You don't have to download the plugins (CloudBridge, CloudBridge-Proxy)
+- If you want your server to save when the server stops, then you need to turn on "auto-save" in server.properties
