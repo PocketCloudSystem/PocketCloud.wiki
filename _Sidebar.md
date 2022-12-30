@@ -23,3 +23,5 @@
 - [SignLayout](https://github.com/PocketCloudSystem/PocketCloud/wiki/SignLayout-Config)
 
 ## RestAPI
+- [Information](https://github.com/PocketCloudSystem/PocketCloud/wiki/Information)
+- [First request](https://github.com/PocketCloudSystem/PocketCloud/wiki/First-request)
