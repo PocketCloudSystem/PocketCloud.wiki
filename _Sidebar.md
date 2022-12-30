@@ -15,3 +15,9 @@
 ## [Commands](https://github.com/PocketCloudSystem/PocketCloud/wiki/Commands)
 
 ## [Permissions](https://github.com/PocketCloudSystem/PocketCloud/wiki/Permissions)
+
+## Configurations
+- [Config](https://github.com/PocketCloudSystem/PocketCloud/wiki/Config)
+- [Modules](https://github.com/PocketCloudSystem/PocketCloud/wiki/Modules-Config)
+- [Messages](https://github.com/PocketCloudSystem/PocketCloud/wiki/Messages-Config)
+- [SignLayout](https://github.com/PocketCloudSystem/PocketCloud/wiki/SignLayout-Config)
