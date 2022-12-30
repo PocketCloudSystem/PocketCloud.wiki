@@ -1,0 +1,3 @@
+- **How to create a sign?** Very easy just place a sign with the first line ist [PocketCloud] and the second line is your template (for example Lobby).
+- **How to remove a sign?** You have to destroy the sign.
+- **How can I transfer to another server?** Just interact with the sign.
