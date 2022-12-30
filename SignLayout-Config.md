@@ -1,0 +1,83 @@
+## SignLayout
+```yaml
+- - - §l§b%server% #Online-State Layout
+    - §e%players%§8/§e%max_players%
+    - §8[§aLOBBY§8]
+    - §eO§7oooo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§aLOBBY§8]
+    - §7o§eO§7ooo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§aLOBBY§8]
+    - §7oo§eO§7oo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§aLOBBY§8]
+    - §7ooo§eO§7o
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§aLOBBY§8]
+    - §7oooo§eO§7
+- - - §l§b%server% #Full-State Layout
+    - §e%players%§8/§e%max_players%
+    - §8[§cFULL§8]
+    - §eO§7oooo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§cFULL§8]
+    - §7o§eO§7ooo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§cFULL§8]
+    - §7oo§eO§7oo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§cFULL§8]
+    - §7ooo§eO§7o
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§cFULL§8]
+    - §7oooo§eO§7
+- - - §l%template% #No Free Server Layout
+    - §cSearching for
+    - §cfree server...
+    - §eO§7oooo
+  - - §l%template%
+    - §cSearching for
+    - §cfree server...
+    - §7o§eO§7ooo
+  - - §l%template%
+    - §cSearching for
+    - §cfree server...
+    - §7oo§eO§7oo
+  - - §l%template%
+    - §cSearching for
+    - §cfree server...
+    - §7ooo§eO§7o
+  - - §l%template%
+    - §cSearching for
+    - §cfree server...
+    - §7oooo§eO§7
+- - - §l§b%server% #Maintenance Layout
+    - §e%players%§8/§e%max_players%
+    - §8[§bMAINTENANCE§8]
+    - §eO§7oooo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§bMAINTENANCE§8]
+    - §7o§eO§7ooo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§bMAINTENANCE§8]
+    - §7oo§eO§7oo
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§bMAINTENANCE§8]
+    - §7ooo§eO§7o
+  - - §l§b%server%
+    - §e%players%§8/§e%max_players%
+    - §8[§bMAINTENANCE§8]
+    - §7oooo§eO§7
+```
