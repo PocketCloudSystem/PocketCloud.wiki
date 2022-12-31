@@ -25,7 +25,7 @@
 ## RestAPI
 - [Information](https://github.com/PocketCloudSystem/PocketCloud/wiki/Information)
 - [First request](https://github.com/PocketCloudSystem/PocketCloud/wiki/First-request)
-- [Template-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Template-Managing-via.-HTTP
-- [Server-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Server-Managing-via.-HTTP
-- [Player-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Player-Managing-via.-HTTP
-- [Plugin-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Plugin-Managing-via.-HTTP
+- [Template-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Template-Managing-via.-HTTP)
+- [Server-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Server-Managing-via.-HTTP)
+- [Player-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Player-Managing-via.-HTTP)
+- [Plugin-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Plugin-Managing-via.-HTTP)
