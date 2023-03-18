@@ -1,3 +1,5 @@
+You can choose between **tmux** and **screen** as a start method.
+
 ```json
 {
     "cloudPort": 3656,
