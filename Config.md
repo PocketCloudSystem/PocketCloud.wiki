@@ -1,11 +1,16 @@
 ```json
 {
-  "cloud-port": 5678,
-  "debug-mode": false,
-  "rest-api": {
-    "enabled": true,
-    "port": 8000,
-    "auth-key": "123"
-  }
+    "cloudPort": 3656,
+    "debugMode": true,
+    "restAPI": {
+        "enabled": true,
+        "port": 8000,
+        "auth-key": "4KPJRMFZK8"
+    },
+    "startCommands": {
+        "server": "bin/php7/bin/php %SOFTWARE_PATH%PocketMine-MP.phar --no-wizard",
+        "proxy": "java -jar %SOFTWARE_PATH%Waterdog.jar"
+    },
+    "startMethod": "tmux"
 }
 ```
