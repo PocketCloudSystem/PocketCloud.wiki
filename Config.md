@@ -2,17 +2,24 @@ You can choose between **tmux** and **screen** as a start method.
 
 ```json
 {
-    "cloudPort": 3656,
-    "debugMode": true,
-    "restAPI": {
-        "enabled": true,
+    "language": "en_US",
+    "memoryLimit": 512,
+    "debugMode": false,
+    "updateChecks": true,
+    "executeUpdates": true,
+    "startMethod": "tmux",
+    "network": {
+        "port": 3656,
+        "encryption": true
+    },
+    "httpServer": {
+        "enabled": false,
         "port": 8000,
-        "auth-key": "4KPJRMFZK8"
+        "auth-key": "2TZX22N3JI"
     },
     "startCommands": {
-        "server": "bin/php7/bin/php %SOFTWARE_PATH%PocketMine-MP.phar --no-wizard",
+        "server": "%CLOUD_PATH%bin/php7/bin/php %SOFTWARE_PATH%PocketMine-MP.phar --no-wizard",
         "proxy": "java -jar %SOFTWARE_PATH%Waterdog.jar"
-    },
-    "startMethod": "tmux"
+    }
 }
 ```
