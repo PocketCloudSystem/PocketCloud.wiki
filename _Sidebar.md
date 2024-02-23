@@ -22,7 +22,7 @@
 - [Messages](https://github.com/PocketCloudSystem/PocketCloud/wiki/Messages-Config)
 - [SignLayout](https://github.com/PocketCloudSystem/PocketCloud/wiki/SignLayout-Config)
 
-## RestAPI
+## HttpServer
 - [Information](https://github.com/PocketCloudSystem/PocketCloud/wiki/Information)
 - [First request](https://github.com/PocketCloudSystem/PocketCloud/wiki/First-request)
 - [Template-Managing](https://github.com/PocketCloudSystem/PocketCloud/wiki/Template-Managing-via.-HTTP)
