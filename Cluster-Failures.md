@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/failures.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/failures.md in the main branch. Edit it there, changes here are overwritten. -->
 # Failures & recovery
 
 Basic rule: **a failure never stops servers on healthy nodes.** What ran on a failed machine is treated as offline

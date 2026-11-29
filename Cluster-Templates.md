@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/templates.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/templates.md in the main branch. Edit it there, changes here are overwritten. -->
 # Templates & replication
 
 Every node keeps a **full copy** of the template folders. The head owns the valid version of each folder and

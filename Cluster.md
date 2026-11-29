@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/README.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/README.md in the main branch. Edit it there, changes here are overwritten. -->
 # PocketCloud Cluster
 
 PocketCloud can run on several machines as one cluster. Every machine runs the same `pocketcloud.jar` as a
@@ -7,7 +7,7 @@ can run on any node and are managed from the console or HTTP API of any node.
 
 A single machine without a cluster keeps working exactly as before: it is one node that is always head.
 
-> **Status:** the cluster is part of PocketCloud V4 (Java, branch `java`). It is new: test it before you move a production network onto several machines, and report problems on [Discord](https://discord.gg/3HbPEpaE3T) or as a GitHub issue.
+> **Status:** the cluster is part of PocketCloud V4 (Java, branch `main`). It is new: test it before you move a production network onto several machines, and report problems on [Discord](https://discord.gg/3HbPEpaE3T) or as a GitHub issue.
 
 ## Pages
 

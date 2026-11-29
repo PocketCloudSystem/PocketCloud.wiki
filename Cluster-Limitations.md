@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/limitations.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/limitations.md in the main branch. Edit it there, changes here are overwritten. -->
 # Known limitations
 
 - **No live migration.** A running server stays on its node until it stops.

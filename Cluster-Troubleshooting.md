@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/troubleshooting.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/troubleshooting.md in the main branch. Edit it there, changes here are overwritten. -->
 # Troubleshooting
 
 Log messages are quoted without color codes. Start with `node list` on two different nodes: they should show the

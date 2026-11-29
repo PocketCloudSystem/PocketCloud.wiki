@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/configuration.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/configuration.md in the main branch. Edit it there, changes here are overwritten. -->
 # Configuration reference
 
 All files are in `storage/configs/` of each node. Restart the node after changing them.

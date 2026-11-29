@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/scheduling.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/scheduling.md in the main branch. Edit it there, changes here are overwritten. -->
 # Scheduling
 
 Only the **head** decides where a server starts. It hands out the server name and ID; the chosen node reserves the

@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/upgrading.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/upgrading.md in the main branch. Edit it there, changes here are overwritten. -->
 # Upgrading from a single-node setup
 
 A single installation keeps working after the update without any cluster configuration: it is one node that is

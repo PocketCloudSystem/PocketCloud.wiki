@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/plugin-api.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/plugin-api.md in the main branch. Edit it there, changes here are overwritten. -->
 # Plugin API
 
 The API (`cloud-api`) knows about nodes. It works the same in cloud plugins and in plugins on servers/proxies that

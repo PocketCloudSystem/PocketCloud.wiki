@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/setup.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/setup.md in the main branch. Edit it there, changes here are overwritten. -->
 # Setting up a cluster
 
 ## Requirements

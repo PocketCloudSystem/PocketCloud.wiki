@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/overview.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/overview.md in the main branch. Edit it there, changes here are overwritten. -->
 # Cluster overview
 
 ## The head-node model

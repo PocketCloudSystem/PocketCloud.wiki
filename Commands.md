@@ -1,4 +1,4 @@
-<!-- Generated from docs/commands.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/commands.md in the main branch. Edit it there, changes here are overwritten. -->
 # Commands
 
 All commands are typed into the cloud console. `<...>` is required, `[...]` is optional. `help` lists every command

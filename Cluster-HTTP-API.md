@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/http-api.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/http-api.md in the main branch. Edit it there, changes here are overwritten. -->
 # HTTP API in a cluster
 
 The HTTP API runs on **every node** that has `enabled: true` in `http.yml`. A client can talk to any node:
@@ -304,5 +304,5 @@ scrape_configs:
 Scraping more than one node keeps the metrics available when a node fails; the values are the same, so use
 `max by (node)` / `max by (template)` (or `max without (instance)`) in queries.
 
-A ready Grafana dashboard is in [grafana-dashboard.json](https://github.com/PocketCloudSystem/PocketCloud/blob/java/docs/cluster/grafana-dashboard.json): in Grafana under
+A ready Grafana dashboard is in [grafana-dashboard.json](https://github.com/PocketCloudSystem/PocketCloud/blob/main/docs/cluster/grafana-dashboard.json): in Grafana under
 **Dashboards → New → Import**, upload the file and pick your Prometheus data source.

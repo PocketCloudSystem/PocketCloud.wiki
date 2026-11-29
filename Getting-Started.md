@@ -1,4 +1,4 @@
-<!-- Generated from docs/getting-started.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/getting-started.md in the main branch. Edit it there, changes here are overwritten. -->
 # Getting started
 
 From an empty folder to a running network with a proxy and a lobby in about five minutes.
@@ -33,7 +33,7 @@ server list          # Proxy-1 and Lobby-1 are ONLINE
 
 Connect with Minecraft Bedrock to `<your ip>:19132`. You land on the lobby through the proxy.
 
-![Quickstart in the console](https://raw.githubusercontent.com/PocketCloudSystem/PocketCloud/java/docs/images/quickstart.gif)
+![Quickstart in the console](https://raw.githubusercontent.com/PocketCloudSystem/PocketCloud/main/docs/images/quickstart.gif)
 
 ## The template setup
 

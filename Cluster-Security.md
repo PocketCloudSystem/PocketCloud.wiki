@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/security.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/security.md in the main branch. Edit it there, changes here are overwritten. -->
 # Security
 
 ## Mutual TLS between nodes

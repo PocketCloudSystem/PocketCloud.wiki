@@ -1,4 +1,4 @@
-<!-- Generated from docs/cluster/commands.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/cluster/commands.md in the main branch. Edit it there, changes here are overwritten. -->
 # Commands
 
 `<...>` is required, `[...]` is optional.

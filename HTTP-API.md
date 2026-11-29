@@ -1,4 +1,4 @@
-<!-- Generated from docs/http-api.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/http-api.md in the main branch. Edit it there, changes here are overwritten. -->
 # PocketCloud HTTP API Documentation
 
 > **TODO**: Move to wiki tab

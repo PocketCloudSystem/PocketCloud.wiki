@@ -1,4 +1,4 @@
-<!-- Generated from docs/web-panel.md in the java branch. Edit it there, changes here are overwritten. -->
+<!-- Generated from docs/web-panel.md in the main branch. Edit it there, changes here are overwritten. -->
 # Web panel
 
 PocketCloud ships a small web interface in `pocketcloud.jar`. It runs on the HTTP server of the cloud, so there is
