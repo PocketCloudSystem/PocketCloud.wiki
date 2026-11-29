@@ -1,3 +1,5 @@
+> **Legacy:** this page is about the old PHP version of PocketCloud (branch [`v4`](https://github.com/PocketCloudSystem/PocketCloud/tree/v4)). The Java version is documented on [Home](Home).
+
 - Create a folder for the cloud
 - Download this [PHP-Binary](https://jenkins.pmmp.io/job/PHP-8.0-Aggregate/)
 - Put the "bin" directory in the folder
